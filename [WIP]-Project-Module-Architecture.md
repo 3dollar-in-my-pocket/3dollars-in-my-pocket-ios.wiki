@@ -3,6 +3,9 @@
 # 1. Module Architecture
 - v4부터는 [Tuist](https://tuist.io/)를 사용한 모듈화 아키텍처를 적용합니다.
 
+![image](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-ios/assets/7058293/29e3f404-54e8-43ed-8e12-cf11117fbd9b)
+
+
 
 # 1. 아키텍처 패턴
 - MVVM with `Combine`
