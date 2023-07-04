@@ -8,4 +8,4 @@
 ### [2. Branch strategy](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-ios/wiki/Branch-strategy)
 ### [3. Installation](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-ios/wiki/Installation)
 ### [4. Signing](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-ios/wiki/Signing)
-### [5. Distribution](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-manager-ios/wiki/Distribution)
+### [5. [WIP] Distribution](https://github.com/3dollar-in-my-pocket/3dollars-in-my-pocket-ios/wiki/%5BWIP%5D-Distribution)
