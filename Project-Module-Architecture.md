@@ -38,7 +38,8 @@
 - `View.swift`: UIComponent와 Layout을 정의합니다.
 - `ViewController.swift`: View와 ViewModel을 바인딩시켜주는 역할을 합니다.
 - `ViewModel.swift`: 비즈니스로직에 해당하는 코드들만 존재합니다.
-- `Coordinator.swift`: 네비게이션(화면이동) 역할을 합니다.
+- ~~`Coordinator.swift`: 네비게이션(화면이동) 역할을 합니다.~~ (Deprecated. 제거하려고 합니다.)
+
 
 ## 3-1. TemplateView.swift
 - Common 모듈의 BaseView를 상속받아서 사용합니다.
@@ -68,25 +69,7 @@ final class TemplateView: BaseView {
 }
 ```
 
-## 3-2. TemplateCoordinator.swift
-- 프로토콜 형태로 extension으로 확장시켜서 함수를 구현합니다.
-- Commone 모듈의 BaseCoordinator프로토콜을 채택해서 정의합니다.
-
-```swift
-import Common
-
-protocol TemplateCoordinator: AnyObject, BaseCoordinator {
-    func pushDetailViewController()
-}
-
-extension TemplateCoordinator {
-    func pushDetailViewController() {
-        // 네비게이팅 코드 작성!
-    }
-}
-```
-
-## 3-3. TemplateViewModel.swift
+## 3-2. TemplateViewModel.swift
 - 비즈니스로직을 ViewModel 형식에 맞춰서 정의합니다.
 - Common모듈의 BaseViewModel을 상속받아 정의합니다.
 
@@ -112,7 +95,7 @@ final class TemplateViewModel: BaseViewModel {
 }
 ```
 
-## 3-4. TemplateViewController.swift
+## 3-3. TemplateViewController.swift
 - Common 모듈의 BaseViewController를 상속받아 정의합니다.
 - 위에서 구현한 Coordinator도 채택시켜서 정의합니다.
 
@@ -120,7 +103,6 @@ final class TemplateViewModel: BaseViewModel {
 import Common
 
 final class TemplateViewController: BaseViewController, TemplateCoordinator {
-    private weak var coordinator: TemplateCoordinator?
     private let templateView = TemplateView()
     private let viewModel = TemplateViewModel()
     
@@ -128,12 +110,7 @@ final class TemplateViewController: BaseViewController, TemplateCoordinator {
         // 뷰 설정
         self.view = self.templateView
     }
-    
-    override func viewDidLoad() {
-        // 코디네이터 할당
-        self.coordinator = self
-    }
-    
+        
     override func bindViewModelInput() {
         // ViewModel의 Input으로 바인딩시키는 곳입니다.
     }
