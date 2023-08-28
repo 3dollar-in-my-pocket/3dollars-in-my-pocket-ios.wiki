@@ -11,5 +11,12 @@ $ brew install git-lfs
 - Tuist를 사용해 워크 스페이스를 생성합니다.
 - makefile 파일에 스크립트를 작성해두었습니다.
 ```shell
-$ sh makefile
+# 프로젝트 생성
+$ make project
+
+# 프로젝트 편집
+$ make edit
+
+# 프로젝트 정리
+$ make clean
 ```
